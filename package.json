@@ -1,0 +1,16 @@
+{
+  "name": "demo-fake-api",
+  "version": "1.0.0",
+  "description": "Fake API pour la démo Next.js",
+  "license": "ISC",
+  "author": "Gérard Mentor",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server-auth data/db.json --port 4224"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4",
+    "json-server-auth": "^2.1.0"
+  }
+}

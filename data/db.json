@@ -1,0 +1,254 @@
+{
+  "users": [
+    {
+      "email": "della.duck@demo.be",
+      "password": "$2a$10$740eBu65.qoe3wXRyjTeIuaxfgbsX7BuR9ou52j7pihoC41hxHIla",
+      "id": 1
+    },
+    {
+      "email": "b.picsou@demo.be",
+      "password": "$2a$10$aXSIE2MGrr6s5DqNRA2wj.Edq0EW2KuPa0RaFO5P8bm18NT8HipNO",
+      "id": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Café Noir",
+      "description": "Tasse de café filtre chaud",
+      "price": 2.50,
+      "isFood": true,
+      "vat": 6,
+      "stock": 150
+    },
+    {
+      "id": 2,
+      "name": "Croissant au Beurre",
+      "description": "Viennoiserie pur beurre",
+      "price": 1.80,
+      "isFood": true,
+      "vat": 6,
+      "stock": 80
+    },
+    {
+      "id": 3,
+      "name": "Sandwich Jambon-Fromage",
+      "description": "Pain baguette, jambon, emmental, beurre",
+      "price": 4.50,
+      "isFood": true,
+      "vat": 12,
+      "stock": 45
+    },
+    {
+      "id": 5,
+      "name": "Bouteille d'Eau 50cl",
+      "description": "Eau de source plate",
+      "price": 1.20,
+      "isFood": true,
+      "vat": 6,
+      "stock": 200
+    },
+    {
+      "id": 6,
+      "name": "Canette de Soda",
+      "description": "Boisson gazeuse sucrée, 33cl",
+      "price": 2.10,
+      "isFood": true,
+      "vat": 12,
+      "stock": 350
+    },
+    {
+      "id": 8,
+      "name": "Paquet de Chips",
+      "description": "Saveur sel et vinaigre, 150g",
+      "price": 2.75,
+      "isFood": true,
+      "vat": 12,
+      "stock": 120
+    },
+    {
+      "id": 9,
+      "name": "Barre Chocolatée",
+      "description": "Chocolat au lait et noisettes",
+      "price": 1.90,
+      "isFood": true,
+      "vat": 12,
+      "stock": 180
+    },
+    {
+      "id": 11,
+      "name": "Piles AA (x4)",
+      "description": "Piles alcalines longue durée",
+      "price": 5.99,
+      "isFood": false,
+      "vat": 21,
+      "stock": 60
+    },
+    {
+      "id": 12,
+      "name": "Magazine du Jour",
+      "description": "Presse quotidienne",
+      "price": 3.50,
+      "isFood": false,
+      "vat": 21,
+      "stock": 25
+    },
+    {
+      "id": 14,
+      "name": "Paquet de Mouchoirs",
+      "description": "Étui de 10 mouchoirs en papier",
+      "price": 0.90,
+      "isFood": false,
+      "vat": 21,
+      "stock": 400
+    },
+    {
+      "id": 15,
+      "name": "Salade César",
+      "description": "Salade, poulet, croûtons, sauce César",
+      "price": 6.80,
+      "isFood": true,
+      "vat": 12,
+      "stock": 30
+    },
+    {
+      "id": 17,
+      "name": "Yaourt aux Fruits",
+      "description": "Yaourt brassé à la fraise, 125g",
+      "price": 1.50,
+      "isFood": true,
+      "vat": 6,
+      "stock": 90
+    },
+    {
+      "id": 18,
+      "name": "Chewing-gum Menthe",
+      "description": "Tablettes sans sucre",
+      "price": 2.20,
+      "isFood": true,
+      "vat": 12,
+      "stock": 250
+    },
+    {
+      "id": 20,
+      "name": "Brosse à Dents de Voyage",
+      "description": "Avec capuchon de protection",
+      "price": 3.10,
+      "isFood": false,
+      "vat": 21,
+      "stock": 75
+    },
+    {
+      "id": 21,
+      "name": "Mini Dentifrice",
+      "description": "Tube de 25ml",
+      "price": 2.50,
+      "isFood": false,
+      "vat": 21,
+      "stock": 75
+    },
+    {
+      "id": 23,
+      "name": "Jus d'Orange Pressé 25cl",
+      "description": "100% pur jus",
+      "price": 3.20,
+      "isFood": true,
+      "vat": 6,
+      "stock": 65
+    },
+    {
+      "id": 24,
+      "name": "Pain de Mie",
+      "description": "Sachet de 14 tranches",
+      "price": 2.90,
+      "isFood": true,
+      "vat": 6,
+      "stock": 40
+    },
+    {
+      "id": 26,
+      "name": "Chargeur USB-C",
+      "description": "Câble et adaptateur secteur 20W",
+      "price": 15.00,
+      "isFood": false,
+      "vat": 21,
+      "stock": 35
+    },
+    {
+      "id": 27,
+      "name": "Soupe Instantanée",
+      "description": "Saveur poulet et nouilles",
+      "price": 2.40,
+      "isFood": true,
+      "vat": 12,
+      "stock": 110
+    },
+    {
+      "id": 30,
+      "name": "Briquet",
+      "description": "Briquet à pierre classique",
+      "price": 1.80,
+      "isFood": false,
+      "vat": 21,
+      "stock": 300
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "name": "Les Ombres du passé",
+      "description": "Un thriller haletant où un détective affronte ses propres démons pour résoudre une affaire vieille de vingt ans.",
+      "nbPage": 352,
+      "author": "Claire Dubois",
+      "année_de_sortie": 2018
+    },
+    {
+      "id": 2,
+      "name": "Voyage au cœur des étoiles",
+      "description": "Un roman de science-fiction qui explore les limites de lhumanité face à l'inconnu spatial.",
+      "nbPage": 410,
+      "author": "Marc Lemoine",
+      "année_de_sortie": 2021
+    },
+    {
+      "id": 4,
+      "name": "L'Art de la simplicité",
+      "description": "Un guide pratique pour adopter un mode de vie minimaliste et épanoui.",
+      "nbPage": 192,
+      "author": "Julien Morel",
+      "année_de_sortie": 2019
+    },
+    {
+      "id": 5,
+      "name": "Les Chroniques d'Aurélia",
+      "description": "Une épopée fantasy où une jeune héroïne doit sauver son royaume d'une menace millénaire.",
+      "nbPage": 534,
+      "author": "Élodie Garnier",
+      "année_de_sortie": 2020
+    },
+    {
+      "id": 6,
+      "name": "Sous le ciel de Kyoto",
+      "description": "Un roman poétique qui mêle amour, traditions et quête de soi au Japon.",
+      "nbPage": 276,
+      "author": "Hugo Perrin",
+      "année_de_sortie": 2017
+    },
+    {
+      "id": 7,
+      "name": "L'Odyssée des mers",
+      "description": "Une aventure maritime palpitante à travers les océans du globe.",
+      "nbPage": 398,
+      "author": "Nicolas Bernard",
+      "année_de_sortie": 2016
+    },
+    {
+      "id": 10,
+      "name": "Au-delà des montagnes",
+      "description": "Une histoire d'amitié et de survie dans les paysages sauvages de l'Himalaya.",
+      "nbPage": 322,
+      "author": "Thomas Lefèvre",
+      "année_de_sortie": 2013
+    }
+  ]
+}
