@@ -91,7 +91,7 @@
       "price": 3.50,
       "isFood": false,
       "vat": 21,
-      "stock": 25
+      "stock": 0
     },
     {
       "id": 14,
@@ -181,7 +181,7 @@
       "price": 2.40,
       "isFood": true,
       "vat": 12,
-      "stock": 110
+      "stock": 0
     },
     {
       "id": 30,
